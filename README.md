@@ -54,6 +54,6 @@
 - **v1.0.1:** совместимость со Steam-патчем `1.0.2` (`FFRS-Windows_999_P.*`), автоочистка старых `*_999_RU_P.*` и правки 4 иллюстраций обучения.
 - **v1.0:** первый полный релиз перевода.
 
-## Сообщить об ошибке в переводе
+## Обратная связь
 
-Если нашли опечатку, неточный термин или обрезание строки, откройте [Issue](https://github.com/neoru-droid/final-fantasy-resonance-ru/issues/new?template=translation_fix.md) со скриншотом.
+Перевод сделан нейросетью и проверен в игре. Если нашли опечатку, неточный термин или обрезание строки, скиньте скриншот в комментариях под [открытым постом перевода на Boosty](https://boosty.to/cd_tixo/posts/86a45fda-bd48-4687-93e3-8ec603a7ac2c?utm_source=github&utm_medium=readme_feedback&utm_campaign=final-fantasy-resonance) (без регистрации на GitHub) или откройте [Issue на GitHub](https://github.com/neoru-droid/final-fantasy-resonance-ru/issues/new?template=translation_fix.md), поправлю.
